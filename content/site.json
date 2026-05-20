@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "name": "Robn",
+    "tagline": "Simple, powerful, reliable.",
+    "description": "Robn is a cloud-based software platform built for Australian businesses. Straightforward tools, no fluff — just the clarity you need to get things done."
+  },
+  "palette": {
+    "primary": "#1E3A5F",
+    "accent": "#3B82F6",
+    "background": "#F9FAFB",
+    "foreground": "#111827"
+  },
+  "hero": {
+    "headline": "Software that works as hard as you do.",
+    "subhead": "Robn gives Australian businesses a cleaner, simpler way to manage what matters — without the complexity of tools built for someone else.",
+    "ctaLabel": "Get started today",
+    "ctaHref": "#contact"
+  },
+  "sections": [
+    {
+      "kind": "features",
+      "title": "Built for the way you actually work",
+      "body": "No unnecessary bells and whistles. Robn is designed around the tasks that matter most to small and medium-sized Australian businesses — giving you control without the learning curve.",
+      "items": [
+        {
+          "title": "Simple by design",
+          "body": "A clean interface that your team can pick up in minutes, not months. Less time training, more time doing."
+        },
+        {
+          "title": "Your data, your control",
+          "body": "Your business information stays yours. Robn keeps things transparent, secure, and accessible whenever you need it."
+        },
+        {
+          "title": "Built for Australian businesses",
+          "body": "We understand the local context — from GST to the pace of a growing Western Sydney operation. Robn is made with that in mind."
+        },
+        {
+          "title": "Reliable where it counts",
+          "body": "Consistent uptime and a platform you can depend on, day in and day out. No surprises when you're in the middle of something important."
+        }
+      ]
+    },
+    {
+      "kind": "about",
+      "title": "From Liverpool to wherever you're running your business",
+      "body": "Robn is a Western Sydney SaaS business with a straightforward mission: give Australian operators a smarter way to work. We're not chasing buzzwords or overpromising — we're focused on building software that genuinely makes your day easier. Whether you're a sole trader or a growing team, Robn is built to scale with you."
+    },
+    {
+      "kind": "services",
+      "title": "What Robn does for your business",
+      "items": [
+        {
+          "title": "Cloud-based platform",
+          "body": "Access your tools and data from anywhere — browser, desktop, or on the go. No installs, no fuss."
+        },
+        {
+          "title": "Streamlined workflows",
+          "body": "Cut down on the manual back-and-forth. Robn helps you set up repeatable processes so nothing slips through the cracks."
+        },
+        {
+          "title": "Flexible subscription",
+          "body": "Pay for what you need, scale up when you're ready. Simple pricing with no lock-in surprises."
+        }
+      ]
+    },
+    {
+      "kind": "testimonials",
+      "title": "Trusted by Australian businesses",
+      "items": [
+        {
+          "title": "A breath of fresh air",
+          "body": "\"Finally a platform that doesn't assume I have an IT department. Robn just works.\" — Small business owner, Western Sydney"
+        },
+        {
+          "title": "Exactly what we needed",
+          "body": "\"We were drowning in spreadsheets. Robn helped us get organised without overhauling everything overnight.\" — Operations manager, NSW"
+        }
+      ]
+    },
+    {
+      "kind": "contact",
+      "title": "Ready to get started?",
+      "body": "Drop us a line and we'll show you how Robn can work for your business. No hard sell — just a straightforward conversation."
+    }
+  ],
+  "contact": {
+    "phone": null,
+    "email": null,
+    "address": "Liverpool, NSW, Australia",
+    "hours": null
+  },
+  "footer": {
+    "blurb": "Robn — simple, powerful, reliable software for Australian businesses. Built in Western Sydney."
+  }
+}
